@@ -41,6 +41,10 @@ def main():
             if player.collides_with(ast):
                 print("Game over!")
                 sys.exit()
+            for bullet in shots:
+                if bullet.collides_with(ast):
+                    bullet.kill()
+                    ast.kill()
 
         for obj in drawable:
             obj.draw(screen)
