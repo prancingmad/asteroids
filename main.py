@@ -44,7 +44,7 @@ def main():
             for bullet in shots:
                 if bullet.collides_with(ast):
                     bullet.kill()
-                    ast.kill()
+                    ast.split()
 
         for obj in drawable:
             obj.draw(screen)
